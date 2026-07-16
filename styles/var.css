@@ -1,0 +1,22 @@
+:root {
+    /* 색상 */
+    --color-basic:#fff;
+    --color-primary:#2B6AB3;
+    /* 글자 */
+    --font-size-s:0.875em;
+    --font-size-mx:2em;
+    --font-size-lg:3.375em;
+    /* 크기 */
+    --width-main:402px;
+    --height-main:874px;
+    --width-img:24px;
+    /* 여백 */
+    --spacing-s:12px;
+    --spacing-m:16px;
+    --spacing-mx:30px;
+    --spacing-mlg:130px;
+    /* 기타 */
+    --letter-spacing_m:-0.06em;
+    --letter-spacing_s:-0.02em;
+    --shadow-sm: 0 8px 10px rgba(0,0,0,0.25);
+}

@@ -1,0 +1,102 @@
+/* index.css */
+body {background-color:#f5f5f5;}
+main {
+    width:var(--width-main); height:var(--height-main);
+    background-image:url(../images/weather_bg.png);
+    background-repeat:no-repeat;
+    background-position: left top;
+    background-size:100%;
+    display:flex;
+    flex-flow:column nowrap;
+    /* justify-content:space-between; */
+    padding-top:var(--spacing-mlg);
+    margin:0 auto;
+    position:relative;
+    text-align:center;
+}
+/* =========================================== 상단 나의 위치 */
+main .top {
+    display:flex;
+    flex-flow:column nowrap;
+    align-items:center;
+    gap:var(--spacing-s);
+}
+main .top * {
+    color:var(--color-basic);
+}
+main .top p {
+    font-size:var(--font-size-s);
+}
+main .top .pst {
+    font-size:var(--font-size-mx);
+    letter-spacing:var(--letter-spacing_s);
+}
+main .top .weather {
+    font-size:var(--font-size-lg);
+    letter-spacing:var(--letter-spacing_m);
+    margin-bottom:var(--spacing-mx);
+}
+main .top .info {
+    width:150px;
+    display: flex;
+    flex-flow:row wrap;
+    justify-content:space-between;
+}
+main .top .info .temper {
+    width:100%;
+    margin-bottom:var(--spacing-s);
+}
+main .top .info .max_min .max {width:50%;}
+main .top .info .max_min .min {width:50%;}
+/* =========================================== 하단 날씨 */
+main .btm {
+    width:100%;
+    position: absolute;
+    left:0; bottom:0;
+    /* width:100%;
+    position: absolute;
+    left:0; bottom:0;
+    text-align:center;
+    overflow:auto; */
+}
+main .btm * {
+    color:var(--color-basic);
+    font-size:var(--font-size-s);
+}
+main .btm .notice {
+    text-align:center;
+    margin-bottom:var(--spacing-m);
+    /* position: sticky;
+    left:0; top:0; width:100%; */
+}
+main .btm .time_wrap {
+    display:flex;
+    overflow:auto;
+    background-color:var(--color-primary);
+    padding:20px 15px 70px 15px;
+    gap:32px;
+    /* width:max-content; 
+    // (위) 나중에 컴퓨터나 피씨, 자바스크립트 등을 하려면 안전 넣는게 좋음
+    display:flex; flex-flow:row nowrap;
+    margin-top:20px;
+    gap:32px;
+    background-color:#2B6AB3;
+    padding:20px 15px 70px; (상 좌,우 하) */
+}
+main .btm .time_wrap li {
+    text-align:center;
+    display:flex;
+    flex-flow:column nowrap;
+    gap:4px;
+    /* width:calc(100% / 13); (100% / li의 갯수)
+    display:flex; flex-flow:column nowrap;
+    justify-content:center;
+    gap:4px; */
+}
+main .btm .time_wrap li .time {/* width:max-content; */}
+main .btm .time_wrap li img {
+    width:var(--width-img);
+    /* filter:invert(1); */
+    /* (위) 흑백 색상 반전 */
+}
+main .btm .time_wrap li .temperature {}
